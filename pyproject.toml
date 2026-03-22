@@ -1,0 +1,10 @@
+[project]
+name = "flight-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.0.1",
+    "snowflake-connector-python>=4.3.0",
+]
